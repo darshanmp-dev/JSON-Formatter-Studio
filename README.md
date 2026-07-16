@@ -73,8 +73,6 @@ A tolerant repair engine that recovers broken JSON the way a compiler recovers f
 
 ## 🖥️ Screenshots
 
-> Screenshots are placeholders. See [`screenshots/README.md`](screenshots/README.md) for what to add and where.
-
 | View | Preview |
 | --- | --- |
 | Beautify / Formatter | ![Formatter](screenshots/formatter.png) |
